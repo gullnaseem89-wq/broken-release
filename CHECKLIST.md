@@ -1,4 +1,4 @@
-# Submission Checklist 
+# Submission Checklist
 - [ ] Run all tests before submitting
 - [ ] Put your files in the submissions/ folder
--[ ] Write a clear commit message
+- [ ] Write a clear commit message
